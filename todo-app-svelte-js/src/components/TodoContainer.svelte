@@ -1,0 +1,11 @@
+<script lang="ts">
+  import TodayDetail from './TodayDetail.svelte';
+  import TaskList from './TaskList.svelte';
+</script>
+
+<div class="h-screen flex flex-col justify-center items-center text-textLight p-12 m-12">
+  <div class="static rounded overflow-hidden shadow-lg bg-white w-4/5 sm:w-1/2 lg:w-2/5 xl:w-1/3 2xl:w-1/4 px-10 h-[75vh] flex flex-col">
+    <TodayDetail />
+    <TaskList />
+  </div>
+</div>

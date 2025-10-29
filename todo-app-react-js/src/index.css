@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+body {
+  background-color: #f0efe9;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+::-webkit-scrollbar {
+  width: 0;
+}
+::-webkit-scrollbar {
+  width: 0;
+}
+html,
+body {
+  height: 100%;
+}
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
